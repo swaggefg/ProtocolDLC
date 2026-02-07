@@ -1,0 +1,77 @@
+{
+  "item.funtime-visuals.top_hat": "Top Hat",
+  "item.funtime-visuals.cowboy_hat": "Cowboy Hat",
+  "item.funtime-visuals.crown": "Crown",
+  "item.funtime-visuals.wizard_hat": "Wizard Hat",
+  "item.funtime-visuals.cat_ears": "Cat Ears",
+  "item.funtime-visuals.devil_horns": "Devil Horns",
+  "item.funtime-visuals.halo_hat": "Halo Hat",
+  "item.funtime-visuals.beanie": "Beanie",
+  "item.funtime-visuals.sombrero": "Sombrero",
+  "item.funtime-visuals.beret": "Beret",
+
+  "item.funtime-visuals.angel_wings": "Angel Wings",
+  "item.funtime-visuals.devil_wings": "Devil Wings",
+  "item.funtime-visuals.butterfly_wings": "Butterfly Wings",
+  "item.funtime-visuals.dragon_wings": "Dragon Wings",
+  "item.funtime-visuals.pixie_wings": "Pixie Wings",
+  "item.funtime-visuals.mechanical_wings": "Mechanical Wings",
+
+  "item.funtime-visuals.red_cape": "Red Cape",
+  "item.funtime-visuals.hero_cape": "Hero Cape",
+  "item.funtime-visuals.royal_cape": "Royal Cape",
+  "item.funtime-visuals.mystic_cape": "Mystic Cape",
+
+  "item.funtime-visuals.flame_aura": "Flame Aura",
+  "item.funtime-visuals.hearts_aura": "Hearts Aura",
+  "item.funtime-visuals.note_aura": "Note Aura",
+  "item.funtime-visuals.magic_aura": "Magic Aura",
+  "item.funtime-visuals.snow_aura": "Snow Aura",
+  "item.funtime-visuals.ender_aura": "Ender Aura",
+
+  "item.funtime-visuals.cosmetic_station": "Cosmetic Station",
+  "item.funtime-visuals.display_case": "Display Case",
+
+  "block.funtime-visuals.cosmetic_station": "Cosmetic Station",
+  "block.funtime-visuals.display_case": "Display Case",
+
+  "gui.funtime-visuals.cosmetic_title": "Cosmetics",
+  "gui.funtime-visuals.tab.hat": "Hats",
+  "gui.funtime-visuals.tab.wings": "Wings",
+  "gui.funtime-visuals.tab.cape": "Capes",
+  "gui.funtime-visuals.tab.particle": "Particles",
+  "gui.funtime-visuals.reset": "Reset All",
+  "gui.funtime-visuals.preview": "Preview",
+
+  "container.funtime-visuals.cosmetic_station": "Cosmetic Station",
+
+  "key.funtime-visuals.open_cosmetics": "Open Cosmetics",
+  "category.funtime-visuals.general": "Funtime Visuals",
+
+  "command.funtime-visuals.cosmetic.usage": "Usage: /cosmetic <open|set|reset|list>",
+  "command.funtime-visuals.cosmetic.open.success": "Opening cosmetics menu...",
+  "command.funtime-visuals.cosmetic.set.success": "Set %s to %s",
+  "command.funtime-visuals.cosmetic.set.usage": "Usage: /cosmetic set <type> <id>",
+  "command.funtime-visuals.cosmetic.invalid_type": "Invalid cosmetic type: %s",
+  "command.funtime-visuals.cosmetic.invalid_id": "Invalid cosmetic ID: %s",
+  "command.funtime-visuals.cosmetic.type_mismatch": "Cosmetic %s is not of type %s",
+  "command.funtime-visuals.cosmetic.reset.success": "Reset %s cosmetic",
+  "command.funtime-visuals.cosmetic.resetall.success": "Reset all cosmetics",
+  "command.funtime-visuals.cosmetic.list.header": "Available Cosmetics:",
+  "command.funtime-visuals.cosmetic.list.type": "%s: %s",
+
+  "command.funtime-visuals.particle.usage": "Usage: /particle <set|clear|list>",
+  "command.funtime-visuals.particle.set.success": "Set particle effect to %s",
+  "command.funtime-visuals.particle.clear.success": "Cleared particle effect",
+  "command.funtime-visuals.particle.invalid_effect": "Invalid particle effect: %s",
+  "command.funtime-visuals.particle.list.header": "Available Particle Effects:",
+  "command.funtime-visuals.particle.list.effects": "%s",
+
+  "subtitles.funtime-visuals.cosmetic_equip": "Cosmetic equipped",
+  "subtitles.funtime-visuals.cosmetic_unequip": "Cosmetic unequipped",
+  "subtitles.funtime-visuals.gui_open": "GUI opens",
+  "subtitles.funtime-visuals.gui_click": "Button clicks",
+  "subtitles.funtime-visuals.particle_apply": "Particles applied",
+  "subtitles.funtime-visuals.level_up_celebration": "Level up celebration",
+  "subtitles.funtime-visuals.wings_flap": "Wings flap"
+}

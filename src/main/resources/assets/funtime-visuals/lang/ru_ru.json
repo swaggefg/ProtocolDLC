@@ -1,0 +1,77 @@
+{
+  "item.funtime-visuals.top_hat": "Цилиндр",
+  "item.funtime-visuals.cowboy_hat": "Ковбойская шляпа",
+  "item.funtime-visuals.crown": "Корона",
+  "item.funtime-visuals.wizard_hat": "Шляпа волшебника",
+  "item.funtime-visuals.cat_ears": "Кошачьи ушки",
+  "item.funtime-visuals.devil_horns": "Рожки демона",
+  "item.funtime-visuals.halo_hat": "Нимб",
+  "item.funtime-visuals.beanie": "Шапка бини",
+  "item.funtime-visuals.sombrero": "Сомбреро",
+  "item.funtime-visuals.beret": "Берет",
+
+  "item.funtime-visuals.angel_wings": "Крылья ангела",
+  "item.funtime-visuals.devil_wings": "Крылья демона",
+  "item.funtime-visuals.butterfly_wings": "Крылья бабочки",
+  "item.funtime-visuals.dragon_wings": "Крылья дракона",
+  "item.funtime-visuals.pixie_wings": "Крылья пикси",
+  "item.funtime-visuals.mechanical_wings": "Механические крылья",
+
+  "item.funtime-visuals.red_cape": "Красный плащ",
+  "item.funtime-visuals.hero_cape": "Плащ героя",
+  "item.funtime-visuals.royal_cape": "Королевский плащ",
+  "item.funtime-visuals.mystic_cape": "Мистический плащ",
+
+  "item.funtime-visuals.flame_aura": "Аура пламени",
+  "item.funtime-visuals.hearts_aura": "Аура сердец",
+  "item.funtime-visuals.note_aura": "Аура нот",
+  "item.funtime-visuals.magic_aura": "Магическая аура",
+  "item.funtime-visuals.snow_aura": "Снежная аура",
+  "item.funtime-visuals.ender_aura": "Аура эндера",
+
+  "item.funtime-visuals.cosmetic_station": "Станция косметики",
+  "item.funtime-visuals.display_case": "Витрина",
+
+  "block.funtime-visuals.cosmetic_station": "Станция косметики",
+  "block.funtime-visuals.display_case": "Витрина",
+
+  "gui.funtime-visuals.cosmetic_title": "Косметика",
+  "gui.funtime-visuals.tab.hat": "Шляпы",
+  "gui.funtime-visuals.tab.wings": "Крылья",
+  "gui.funtime-visuals.tab.cape": "Плащи",
+  "gui.funtime-visuals.tab.particle": "Частицы",
+  "gui.funtime-visuals.reset": "Сбросить всё",
+  "gui.funtime-visuals.preview": "Превью",
+
+  "container.funtime-visuals.cosmetic_station": "Станция косметики",
+
+  "key.funtime-visuals.open_cosmetics": "Открыть косметику",
+  "category.funtime-visuals.general": "Funtime Visuals",
+
+  "command.funtime-visuals.cosmetic.usage": "Использование: /cosmetic <open|set|reset|list>",
+  "command.funtime-visuals.cosmetic.open.success": "Открываю меню косметики...",
+  "command.funtime-visuals.cosmetic.set.success": "Установлено %s: %s",
+  "command.funtime-visuals.cosmetic.set.usage": "Использование: /cosmetic set <тип> <id>",
+  "command.funtime-visuals.cosmetic.invalid_type": "Неверный тип косметики: %s",
+  "command.funtime-visuals.cosmetic.invalid_id": "Неверный ID косметики: %s",
+  "command.funtime-visuals.cosmetic.type_mismatch": "Косметика %s не относится к типу %s",
+  "command.funtime-visuals.cosmetic.reset.success": "Сброшена косметика: %s",
+  "command.funtime-visuals.cosmetic.resetall.success": "Сброшена вся косметика",
+  "command.funtime-visuals.cosmetic.list.header": "Доступная косметика:",
+  "command.funtime-visuals.cosmetic.list.type": "%s: %s",
+
+  "command.funtime-visuals.particle.usage": "Использование: /particle <set|clear|list>",
+  "command.funtime-visuals.particle.set.success": "Установлен эффект частиц: %s",
+  "command.funtime-visuals.particle.clear.success": "Эффект частиц сброшен",
+  "command.funtime-visuals.particle.invalid_effect": "Неверный эффект частиц: %s",
+  "command.funtime-visuals.particle.list.header": "Доступные эффекты частиц:",
+  "command.funtime-visuals.particle.list.effects": "%s",
+
+  "subtitles.funtime-visuals.cosmetic_equip": "Косметика экипирована",
+  "subtitles.funtime-visuals.cosmetic_unequip": "Косметика снята",
+  "subtitles.funtime-visuals.gui_open": "Интерфейс открывается",
+  "subtitles.funtime-visuals.gui_click": "Нажатие кнопки",
+  "subtitles.funtime-visuals.particle_apply": "Частицы применены",
+  "subtitles.funtime-visuals.level_up_celebration": "Празднование уровня",
+  "subtitles.funtime-visuals.wings_flap": "Взмах крыльев"
+}

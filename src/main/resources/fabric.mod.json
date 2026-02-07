@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "funtime-visuals",
+  "version": "${version}",
+  "name": "FuntimeVisuals",
+  "description": "Cosmetic mod for Funtime server - hats, wings, capes, particles and more!",
+  "authors": [
+    "Funtime Team"
+  ],
+  "contact": {
+    "homepage": "https://funtime.example.com",
+    "sources": "https://github.com/funtime/visuals"
+  },
+  "license": "MIT",
+  "icon": "assets/funtime-visuals/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.funtime.visuals.FuntimeVisualsMod"
+    ],
+    "client": [
+      "com.funtime.visuals.FuntimeVisualsClient"
+    ],
+    "modmenu": [
+      "com.funtime.visuals.integration.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.4",
+    "java": ">=21"
+  },
+  "suggests": {
+    "trinkets": "*",
+    "modmenu": ">=13.0.0"
+  }
+}

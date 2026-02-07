@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "funtime-visuals:block/cosmetic_station"
+    },
+    "facing=south": {
+      "model": "funtime-visuals:block/cosmetic_station",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "funtime-visuals:block/cosmetic_station",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "funtime-visuals:block/cosmetic_station",
+      "y": 270
+    }
+  }
+}
