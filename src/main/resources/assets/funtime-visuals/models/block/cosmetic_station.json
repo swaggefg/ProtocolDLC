@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "funtime-visuals:block/cosmetic_station_side",
+    "north": "funtime-visuals:block/cosmetic_station_front",
+    "south": "funtime-visuals:block/cosmetic_station_side",
+    "east": "funtime-visuals:block/cosmetic_station_side",
+    "west": "funtime-visuals:block/cosmetic_station_side",
+    "up": "funtime-visuals:block/cosmetic_station_top",
+    "down": "funtime-visuals:block/cosmetic_station_bottom"
+  }
+}

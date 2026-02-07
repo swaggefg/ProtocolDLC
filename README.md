@@ -1,110 +1,70 @@
-# ProtocolDLC Website
+# FuntimeVisuals
 
-Современный многостраничный HTML-сайт для мода ProtocolDLC с темной темой и неоновыми акцентами (фиолетовый/голубой).
+A cosmetic mod for Minecraft Fabric 1.21.4 that adds visual customization options including hats, wings, capes, particles, and more!
 
-## 🎨 Дизайн
+## Features
 
-- **Темная тема**: `#0f0f23`, `#1a1a2e`, `#252541`
-- **Неоновые акценты**: 
-  - Фиолетовый: `#9333ea`, `#a855f7`
-  - Голубой: `#06b6d4`, `#22d3ee`
-- **Адаптивный дизайн**: Mobile-first подход
-- **Эффекты**: Glassmorphism, плавные анимации, стилизованные скроллбары
+### 🎩 Cosmetic System
+- **Hats**: Top Hat, Crown, Wizard Hat, Cat Ears, Devil Horns, and more!
+- **Wings**: Angel Wings, Devil Wings, Butterfly Wings, Dragon Wings, and more!
+- **Capes**: Red Cape, Hero Cape, Royal Cape, Mystic Cape
+- **Particles**: Flame Aura, Hearts, Notes, Magic, Snow, Ender effects
 
-## 📄 Страницы
+### 🎨 GUI
+- Interactive cosmetic selection screen with player preview
+- Tab-based navigation (Hats, Wings, Capes, Particles)
+- Real-time preview of cosmetics on your character
 
-1. **index.html** - Главная страница с hero-секцией и основными преимуществами
-2. **features.html** - Детальное описание функций и возможностей (8 категорий)
-3. **gallery.html** - Галерея скриншотов с вкладками и модальным окном
-4. **documentation.html** - Полная документация с установкой, FAQ и решением проблем
-5. **community.html** - Сообщество с социальными ссылками и формой обратной связи
-6. **account.html** - Личный кабинет с формами входа/регистрации
-7. **download.html** - Страница загрузки с версиями и гайдом установки
+### 🛠️ Blocks
+- **Cosmetic Station**: Open the cosmetic GUI by interacting with this block
+- **Display Case**: Showcase your favorite cosmetic items
 
-## 🚀 Функциональность
+### ⌨️ Commands
+- `/cosmetic open` - Open the cosmetic GUI
+- `/cosmetic set <type> <id>` - Set a specific cosmetic
+- `/cosmetic reset [type]` - Reset cosmetics
+- `/particle set <effect>` - Set particle effect
 
-- ✅ Мобильное меню с toggle
-- ✅ Система вкладок для multi-section страниц
-- ✅ Модальное окно галереи с навигацией (стрелки, ESC, клавиатура)
-- ✅ Валидация форм с сообщениями об ошибках
-- ✅ Плавная прокрутка (smooth scroll)
-- ✅ Intersection Observer для анимаций при скролле
-- ✅ Debounce/Throttle утилиты для оптимизации
-- ✅ FAQ с раскрывающимися ответами
-- ✅ Единый header и footer на всех страницах
+### 🎮 Keybindings
+- Press `C` (configurable) to quickly open the cosmetic menu
 
-## 🛠️ Технологии
+## Installation
 
-- **HTML5** - семантическая разметка
-- **CSS3** - современные CSS возможности (Grid, Flexbox, Custom Properties)
-- **Vanilla JavaScript** - без фреймворков, чистый JS
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 1.21.4
+2. Download and install [Fabric API](https://modrinth.com/mod/fabric-api)
+3. Place the FuntimeVisuals mod jar in your `mods` folder
 
-## 📁 Структура проекта
+## Building from Source
 
-```
-.
-├── index.html
-├── features.html
-├── gallery.html
-├── documentation.html
-├── community.html
-├── account.html
-├── download.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-├── .gitignore
-├── LICENSE
-└── README.md
+```bash
+./gradlew build
 ```
 
-## 🎯 Как использовать
+The built mod will be in `build/libs/`.
 
-1. Клонируйте репозиторий или скачайте файлы
-2. Откройте `index.html` в браузере
-3. Навигация работает между всеми страницами
+## Development
 
-Сайт полностью статический и не требует backend сервера или сборки.
-
-## ✨ Особенности кода
-
-- **CSS Custom Properties** для легкой настройки цветов
-- **Mobile-first** медиа-запросы
-- **Оптимизация производительности** с throttle/debounce
-- **Доступность** - семантический HTML и ARIA где необходимо
-- **Переиспользуемые компоненты** - карточки, кнопки, формы
-
-## 📱 Адаптивность
-
-- **Desktop**: полная функциональность с hover эффектами
-- **Tablet**: адаптированные grid layouts
-- **Mobile**: мобильное меню, вертикальные layouts
-
-## 🎨 Кастомизация
-
-Все цвета определены через CSS переменные в `:root`:
-
-```css
---color-bg-primary: #0f0f23;
---color-bg-secondary: #1a1a2e;
---color-bg-tertiary: #252541;
---color-purple: #9333ea;
---color-purple-light: #a855f7;
---color-cyan: #06b6d4;
---color-cyan-light: #22d3ee;
+### Project Structure
+```
+src/main/java/com/funtime/visuals/
+├── FuntimeVisualsMod.java       # Main server initialization
+├── FuntimeVisualsClient.java    # Client initialization
+├── block/                       # Custom blocks
+├── client/render/               # Rendering code
+├── command/                     # Commands
+├── cosmetic/                    # Cosmetic system
+├── gui/                         # GUI screens
+├── network/                     # Network packets
+├── particle/                    # Custom particles
+└── registry/                    # Item/Block registries
 ```
 
-Измените их для быстрой настройки цветовой схемы.
+### Requirements
+- Java 21
+- Minecraft 1.21.4
+- Fabric Loader 0.16+
+- Fabric API
 
-## 📄 Лицензия
+## License
 
-Apache License 2.0 - см. файл [LICENSE](LICENSE)
-
-## 🤝 Вклад в проект
-
-Проект открыт для контрибуций! Создавайте Pull Requests или Issues на GitHub.
-
----
-
-Создано с 💜 для сообщества ProtocolDLC
+This mod is licensed under the MIT License.
